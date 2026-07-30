@@ -13,11 +13,11 @@
         <div
           v-for="(img, i) in slides"
           :key="i"
-          class="w-full flex-shrink-0"
+          class="w-full shrink-0"
         >
           <img
             :src="img"
-            class="w-full h-56 md:h-96 object-cover"
+            class="h-52 w-full object-cover sm:h-64 md:h-96"
           />
         </div>
       </div>

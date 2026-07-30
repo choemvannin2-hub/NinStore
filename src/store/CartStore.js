@@ -1,11 +1,12 @@
 import { defineStore } from "pinia";
+import { useToast } from "vue-toastification";
 
 
-
+const toast = useToast();
 
 const cartStore = defineStore("card", {
     state: (state) => ({
-        cart: []
+        cart: [],
     }),
     getters: {
         countCart: (state)=>{
@@ -19,12 +20,12 @@ const cartStore = defineStore("card", {
             if (existing) {
                 existing.qty += qty
             } else {
-                this.cart.push({
-                    ...product,
-                    qty
-                })
+                this.cart.push({...product, qty})
             }
-            alert("✅ Successfully!")
+            toast.success(`${product.title} added to cart 🛒`, {
+            timeout: 2000,
+            position: "top-right"
+        })
         },
         
         increaseQty(id) {
@@ -38,11 +39,9 @@ const cartStore = defineStore("card", {
         },
 
         deleteProduct(id) {
-            this.cart = this.cart.filter(
-                item => item.id !== id
-            )
+            this.cart = this.cart.filter(item => item.id !== id)
         }
-        }
+    }
 })
 
 export default cartStore

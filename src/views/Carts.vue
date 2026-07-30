@@ -1,17 +1,17 @@
 <template>
   <main v-if="cartstore.cart.length" class="bg-gray-100">
     <!-- back to home page  -->
-    <div class="bg-gray-300 w-full py-3 ps-30">
+    <div class="w-full bg-gray-300 px-4 py-3 sm:px-6 lg:px-30">
       <router-link to="/" class="text-[rgb(218,22,8)]">Home > </router-link> 
       <a href="" class="text-[rgb(218,22,8)]">Shopping Cart</a>
     </div>
     <div class="flex justify-center">
-      <div class="w-[78%]">
-        <h1 class="text-2xl text-gray-900 py-7">Your Shopping Cart</h1>
+      <div class="w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+        <h1 class="py-7 text-2xl text-gray-900">Your Shopping Cart</h1>
         <!-- Cart items -->
          <div class="">
           <!-- XL Screen Table -->
-          <table class="w-full shadow-lg xl:grid xs:hidden">
+          <table class="hidden w-full shadow-lg lg:table">
             <thead>
               <tr class="bg-gray-100 text-gray-600 grid grid-cols-[30%_15%_20%_15%_20%]">
                 <th class="p-2">PRODUCT</th>
@@ -73,17 +73,17 @@
             </tbody> 
           </table>
           <!-- SM Screen Table -->
-           <table class="w-full shadow-lg xl:hidden xs:grid">
+           <table class="w-full shadow-lg lg:hidden">
             <thead>
 
             </thead>
             <tbody>
               <tr v-for="product in cartstore.cart"
                 :key="product.id">
-                <td class=" grid w-full px-26 py-12 justify-center text-center ">
+                <td class="grid w-full place-items-center px-4 py-8 text-center sm:px-12">
                   <section class="flex justify-center">
                     <img
-                      class=" h-full object-contain"
+                      class="h-44 w-full object-contain"
                       :src="product.image"
                       alt=""
                     />
@@ -109,16 +109,16 @@
             </tbody>
            </table>
           <!-- pay -->
-          <section class="flex justify-end p-12 space-x-4">
-            <h1 class="xl:text-2xl xs:text-xl">Subtotal:</h1>
-            <h1 class="xl:text-2xl xs:text-xl">${{ subtotal.toFixed(2) }}</h1>
+          <section class="flex justify-end gap-4 px-0 py-8 sm:px-6 lg:p-12">
+            <h1 class="text-xl lg:text-2xl">Subtotal:</h1>
+            <h1 class="text-xl lg:text-2xl">${{ subtotal.toFixed(2) }}</h1>
           </section>
           <!-- button -->
-          <section class="flex justify-end space-x-6 xl:pe-12 pb-12 xs:pe-0">
+          <section class="flex flex-col gap-4 pb-12 sm:flex-row sm:justify-end sm:gap-6 sm:pr-6 lg:pr-12">
             <router-link to="/">
-              <button class="border-2 border-[rgb(220,71,7)] text-[rgb(220,71,7)] px-18 py-2 rounded-xl hover:bg-[rgb(220,71,7)] hover:text-white transition-all">Continue Shopping</button>
+              <button class="w-full border-2 border-[rgb(220,71,7)] px-8 py-2 text-[rgb(220,71,7)] transition-all hover:bg-[rgb(220,71,7)] hover:text-white sm:w-auto sm:px-18">Continue Shopping</button>
             </router-link>
-            <button @click="payment()" class="bg-[rgb(220,71,7)] px-24 py-2 text-white rounded-xl hover:bg-[rgb(185,59,4)] transition-all">Checkout</button>
+            <button @click="payment()" class="w-full bg-[rgb(220,71,7)] px-8 py-2 text-white transition-all hover:bg-[rgb(185,59,4)] sm:w-auto sm:px-24">Checkout</button>
           </section>
          </div>
       </div>
@@ -126,14 +126,14 @@
   </main>
   <!-- if cart empty -->
   <main v-else>
-    <div class="bg-gray-300 w-full py-3 ps-30">
+    <div class="w-full bg-gray-300 px-4 py-3 sm:px-6 lg:px-30">
       <router-link to="/"><a href="" class="text-[rgb(218,22,8)]">Home > </a></router-link> 
       <a href="" class="text-[rgb(218,22,8)]">Shopping Cart</a>
     </div>
     <div class="flex justify-center">
-      <div class="w-[78%]">
+      <div class="w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <h1 class="text-2xl text-gray-900 py-7">Your Shopping Cart</h1>
-        <div class="w-full pt-30 pb-20 grid justify-center items-center">
+        <div class="grid w-full place-items-center py-20 sm:pt-30">
           <i class="fa-solid fa-cart-shopping text-[rgb(220,71,7)] text-9xl"></i>
         </div>
         <div class="grid justify-center pb-12 space-y-4">

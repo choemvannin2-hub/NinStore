@@ -1,8 +1,8 @@
 <template>
-  <main class="bg-mist-200 w-full flex justify-center py-8">
-    <div class="w-[78%]">
-        <h1 class="text-3xl text-gray-900">NINSTORE Shopping Experience</h1>
-        <div class="grid xl:grid-cols-4 xs:grid-cols-2 pt-8 gap-x-5">
+  <main class="w-full bg-gray-200 py-8">
+    <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+        <h1 class="text-2xl text-gray-900 sm:text-3xl">NINSTORE Shopping Experience</h1>
+        <div class="grid grid-cols-1 gap-8 pt-8 sm:grid-cols-2 xl:grid-cols-4 xl:gap-5">
           <div class="">
             <i class="fa-solid fa-truck text-4xl text-gray-900"></i>
             <h1 class="pt-3 text-gray-900 pb-2 text-xl">Delivery to 25 Provinces</h1>

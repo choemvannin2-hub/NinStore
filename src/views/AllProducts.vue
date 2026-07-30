@@ -1,7 +1,7 @@
 <template>
-    <div v-if="getProducts.products.length > 0" class=" grid grid-cols-[25%_75%] bg-gray-100">
-        <div class=" flex justify-center mt-20 ms-10 w-full h-full">
-           <div class="fixed shadow-xl w-65 bg-white px-6 py-4 rounded-2xl space-y-5">
+    <div v-if="getProducts.products.length > 0" class="min-h-screen bg-gray-100 lg:grid lg:grid-cols-[16rem_1fr]">
+        <aside class="p-4 lg:pt-20 lg:pl-8">
+           <div class="space-y-4 rounded-2xl bg-white px-6 py-4 shadow-xl lg:sticky lg:top-28">
              <div class="text-xl">
                 <router-link to="/" >
                     <div class="space-x-2">
@@ -17,9 +17,9 @@
                 <div @click="brand()">Brand</div>
             </div>
            </div>
-        </div>
-        <div v-if="getProducts.filterproduct.length" class=" grid xl:grid-cols-4 xs:grid-cols-2 pt-9 gap-x-5 p-10">
-            <main v-for="p in getProducts.filterproduct" :key="p.id" class="card box-border h-68 rounded-xl grid xl:grid-rows-[50%_18%_32%] xl:hover:shadow-lg xl:hover:bg-gray-50 mb-20">
+        </aside>
+        <div v-if="getProducts.filterproduct.length" class="grid grid-cols-2 gap-4 p-4 pt-5 sm:grid-cols-3 sm:p-6 lg:grid-cols-3 lg:p-8 xl:grid-cols-4 xl:gap-5 xl:p-10">
+            <main v-for="p in getProducts.filterproduct" :key="p.id" class="card grid min-h-64 grid-rows-[50%_18%_32%] rounded-xl bg-white p-2 shadow-sm sm:min-h-68 lg:hover:bg-gray-50 lg:hover:shadow-lg xl:mb-8">
                 <div class="">
                 <img class="w-full rounded-xl h-full object-contain" :src="p.image" alt="">
                 </div>
@@ -32,14 +32,14 @@
                 </div>
             </main>
         </div>
-        <div v-else class="h-96 pb-40 grid items-center justify-center pe-50 mt-10">
+        <div v-else class="grid h-96 place-items-center p-6 text-center">
           <h1 class="text-2xl">
             No Results 
             <i class="fa-regular fa-face-grin-tongue-squint"></i> <br> 
             <span class="text-lg">Please try another search.</span></h1>
         </div>
     </div>
-    <div v-else class="w-screen h-screen flex justify-center mt-12 text-2xl">
+    <div v-else class="flex h-screen w-full justify-center pt-12 text-2xl">
         <i class="fa-solid fa-spinner"></i>
     </div>
 </template>

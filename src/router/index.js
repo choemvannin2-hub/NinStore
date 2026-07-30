@@ -1,7 +1,7 @@
 import Home from '../views/Home.vue'
-import Add_to_Cart from '../views/Add_to_Cart.vue'
+import Carts from '../views/Carts.vue'
 import { createRouter, createWebHistory } from 'vue-router'
-import Add_items from '../views/Add_items.vue'
+import ProductDetails from '../views/ProductDetails.vue'
 import AllProducts from '../views/AllProducts.vue'
 import Login from '../components/common/Login.vue'
 
@@ -12,11 +12,11 @@ const routes=[
     },
     {
         path:'/cart',
-        component: Add_to_Cart
+        component: Carts
     },
     {
         path:'/items/:id',
-        component: Add_items
+        component: ProductDetails
     },
     {
         path:'/all/products',

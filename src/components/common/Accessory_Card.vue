@@ -1,5 +1,5 @@
 <template>
-  <main v-for="p in getProducts.products2" :key="p.id" class="card box-border xl:h-68 rounded-xl grid grid-rows-[50%_18%_32%] xl:hover:shadow-lg xl:hover:bg-gray-50 xl:mb-20 xs:mb-0">
+  <main v-for="p in getProducts.products2" :key="p.id" class="card grid min-h-64 grid-rows-[50%_18%_32%] rounded-xl bg-white p-2 shadow-sm sm:min-h-68 lg:hover:bg-gray-50 lg:hover:shadow-lg xl:mb-20">
     <div class="">
       <img class="w-full rounded-xl h-full object-contain" :src="p.image" alt="">
     </div>
