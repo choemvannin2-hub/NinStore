@@ -138,7 +138,7 @@
         </div>
         <div class="grid justify-center pb-12 space-y-4">
           <h1 class="text-xl">Your cart is empty.</h1>
-          <router-link to="/">
+          <router-link to="/all/products">
             <button class="px-6 py-2 rounded-xl bg-[rgb(220,71,7)] text-white hover:bg-[rgb(189,60,5)] transition-all">Continue Shopping</button>
           </router-link>
         </div>
