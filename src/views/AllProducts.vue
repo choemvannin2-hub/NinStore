@@ -1,7 +1,7 @@
 <template>
     <div v-if="getProducts.products.length > 0" class="min-h-screen bg-gray-100 lg:grid lg:grid-cols-[16rem_1fr]">
         <aside class="p-4 lg:pt-20 lg:pl-8">
-           <div class="space-y-4 rounded-2xl bg-white px-6 py-4 shadow-xl lg:sticky lg:top-28">
+           <div class="space-y-4 rounded-2xl bg-white px-6 py-4 shadow-xl lg:sticky lg:top-36">
              <div class="text-xl">
                 <router-link to="/" >
                     <div class="space-x-2">

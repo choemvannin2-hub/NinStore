@@ -29,13 +29,13 @@
               : `cart_btn w-full px-8 py-2 border-2 border-[rgb(218,22,8)] rounded-lg text-[rgba(225,34,20,0.78)] hover:bg-gray-100 font-medium select-none sm:w-auto`"
               >
 
-                Add to cart
+                <i class="fa-solid fa-cart-plus"></i> Add to cart
 
               </button>
               
               <!-- payment now -->
               <button @click="payment()" class="pay_btn w-full px-8 py-2 bg-[rgb(218,22,8)] rounded-lg text-white font-medium border-2 border-[rgb(218,22,8)] hover:bg-[rgba(169,15,4,0.9)] select-none sm:w-auto">
-                Buy now
+                <i class="fa-regular fa-credit-card"></i> Buy now
               </button>
            </div>
         </div>
